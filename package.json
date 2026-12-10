@@ -1,0 +1,34 @@
+{
+  "name": "pi-compaction-model",
+  "version": "1.0.0",
+  "description": "Pi extension: run context compaction and branch summaries on a dedicated model, independent of the conversation model.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "compaction",
+    "context"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "index.ts",
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ]
+}
